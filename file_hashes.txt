@@ -8,7 +8,7 @@ b00422acc2fbc235774f896d8c29e1e946b90b9d3faec9dacdfbacd7f4d09fbf  ./admins/manag
 b7a8600b9638527c0b2eb6e9b54e5b7cecb48001ab219f1f2f6c76803f96d686  ./admins/managing-invite-requests.md
 6f97f06ea5d3ea4dbda95c53c2a0127758d37d8515298acc068cee8a2ea95742  ./admins/managing-users.md
 168fb783c42a8c3e3a01968184362f5c9ef43a0bb395f4a91d01977c91dbc1b0  ./admins/scim-api.md
-38611fd626b7152b056c35fe5a6230e6ff597b97f3884b9e823adf435c2a2f5c  ./agent-setup/prompt.md
+5757e2b69807fd44d7be5309e84ebc36f95d8dd2d3632e268c370679ca5d1bff  ./agent-setup/prompt.md
 f25ee1d92fc01cc7071b7b20fc4ef2ffb2be380e466d1ccfa2094c75768e462d  ./ai/agent-context-management.md
 0fa7573a8f76ef68205e1fe777a0e3a4e818b4dd36fa4dd52a2d771c96a04cbb  ./ai/agent-governance.md
 6b4f8f1924ef54c2c6353adeb9771b7f65536740faf5742c3962c2c8f29b591d  ./ai/agent-quickstart.md
@@ -34,7 +34,7 @@ feef6d397fe6d32cb9b7a6b4309aace0b223c920414f437db09b059029f606a9  ./ai/slack-mcp
 83f53d0ee2f71fc8789f131b14d3d2bfd29ce9835762b31747af66e0bf2ad195  ./ai/slack-mcp-server/connect-to-harnesses.md
 4bc2941d7408084a8f56f73eca2ce9da5234c412355334b3b0c7e3404b98a32d  ./ai/slack-mcp-server/developing.md
 6cd9e516d7e3c6d95ee795a1f5dc42c82ae04b74245ae4f117ab4313112f7ca2  ./ai/slack-mcp-server/index.md
-35e5c0001781b434aeb7056d60237cd8ebe1069e49112d42c2b5cb6165249f08  ./ai/slack-skills-plugin.md
+2cd6edfb21d7a805758644d77cca8c152ea4311b5b7b5147d08084f6ac0b6d23  ./ai/slack-skills-plugin.md
 7d38eb5a4ab945933ce5bd0ddd19dc4ed85ac59a50b56e36af7b58c8edbfa254  ./ai/slackbot-mcp-client/admin-approval.md
 745b1c3d9893852be00fc3c5b87ad95748e0867c1b9374676375b4a52fcd0615  ./ai/slackbot-mcp-client/distributing.md
 1c42087cd7090fd98627a2eea3543f4b94dd8351c80bced8a5c3e59845bb6d86  ./ai/slackbot-mcp-client/index.md
@@ -322,10 +322,13 @@ fa606f0363e3cff5334158499e3612ff41debdc7dcb94371ab120c576e1aac46  ./changelog/20
 60113bf1b42e4b9fb063ffc135d50a8af2d4cc522a2b5f2e5e51cacfd2d0eae8  ./changelog/2026/11/13/slack-cli.md
 25441728b61b0c4a773cd0f6e631c81b2881e133d9235e272559ad7324521802  ./changelog/2026/11/17/slack-skills-plugin.md
 f675e4f49502e9b016595cb4321f45171fb9c1aa357b5cad7da3191e24ae16bc  ./changelog/2026/11/18/agent-tasks-tab.md
+c2082fc7a19f9402c4a530616eee898b0b8b5b6c90c9e75b3d5235299c494860  ./changelog/2026/11/27/slack-skills-plugin.md
 17f7348b2fd167f623fd1545aa6a18ae60159c6c2117bed4d52b704424eec4d7  ./changelog/2026/11/30/slack-code-pr-tabs.md
 84dce2d3ad1f9502d162e56e3f90926cf91e4deb483ce74faa8d626e3bdfc2f9  ./changelog/2026/11/30/slackbot-skill-sets-api.md
 5f00f6df631d519a0891923e938428446f91f8451f576bdff825d7e14573de55  ./changelog/2026/11/30/standardized-auth.md
-4f9720d906d8949a8f025012cb89771f42d14ba29fa4bc0f8ea7ef7c563b1b5a  ./changelog/index.md
+0fb7f3c98ff81e3042a672ee3ee6058e8b2b63467e3e776c01f45d03f262183f  ./changelog/2026/12/01/app-update-notifications.md
+bf5269a1b59ea958cf073d5fa92cc68999a992d81d43b5da264caffa8b72f18b  ./changelog/2026/12/01/sandbox-frontline-members.md
+beef7e063716901fff5a14eba73791b3b243e0d75b896d04e51ea07e8ffa4ce0  ./changelog/index.md
 2dc48f8e04f3cf3447f06541218c54cf4ce5acc9ed402714cfa01a1c5bd8c910  ./changelog/tags/announcement.md
 29b29f22ffba3428bd44ae2efe1d33667a8ba1b6806ee5e0e5519926760349e1  ./changelog/tags/beta.md
 54ca2c06815a72679a65fce528e01b67113357843975aae9c5e26466a6974800  ./changelog/tags/block-kit.md
@@ -337,12 +340,12 @@ e5fffb0766fe38cd26cd726f193fc6266a3a51f25466b4d72069a14a65e3ba3e  ./changelog/ta
 a2b8f733db375d4e9a810c613c93056ce32fe7d469a74c2560080b4a9709861f  ./changelog/tags/deprecation.md
 ef774139d9b02ecf1849b04781fd54bf14468bd6f4c65002ec7d8a627b28012f  ./changelog/tags/index.md
 89cc9e56f46ad2e253b5fb1733d976b4e8e68debc255f83fc86b7b05e5f4825c  ./changelog/tags/java-slack-sdk.md
-9b84c07fb0c8c1605f3a2be5d043207a8ef5e2044db8131e99b0fd58a7b358a5  ./changelog/tags/new-feature.md
+3871ce365197ea22a4f1d732590ef160970dec39c04306113de6b6be46ecd709  ./changelog/tags/new-feature.md
 a73be48fb6c2db06f2604e0607083177353ed9675760b22858113c3d62f5c823  ./changelog/tags/node-slack-sdk.md
 63d1e72ecee132602b8cf9a7c88465023736b69fde01e337a8792660fea2758f  ./changelog/tags/python-slack-sdk.md
-58206b53eb62ce869318b9ca085fc66d70443f921983580800540281847369c4  ./changelog/tags/release.md
+b352f8fffb3a4dde0594a8f3a3c042b8b18dd1bf9aae43d365e1af5b6ed393a2  ./changelog/tags/release.md
 df391090affcc78b530ad102c94efe6f9200a4962ecec4af4d247c9ebeb417cb  ./changelog/tags/slack-cli.md
-6def8bcd5c64f9999b0f794aa2fa34535efe53d22340fa5b575a5007cf938bd6  ./changelog/tags/slack-skills-plugin.md
+e127d483ca6555916d61aa8cf493374063d1a965087c717291d4d7e89d279112  ./changelog/tags/slack-skills-plugin.md
 df4cb099ca830337e8a926227a9dcb7c04e89e7b6a76cebc2af517a9e6237dc7  ./community-code-of-conduct.md
 b0875d6a4c1355109bf3366bf585543b7782b28cb5be9c243245236e69465422  ./concepts/agent-design.md
 e01baabfe3db56a05ced60434101b103d42aaa0ee022e8ed5d036058a285da58  ./concepts/app-design.md
@@ -465,7 +468,7 @@ ccebe4d64423f97b9cc23df9d1838a3b70e67fb771807e775236afd58c14975d  ./reference/bl
 4621cc9bf1dfa347ea9aea8c7a8c6a719102e043ff8a4685dd0021169bfd3885  ./reference/block-kit/block-elements/workflow-button-element.md
 6ff538a94a644e952c972f020b3402e853997b2e887625fa75e7661f5643701c  ./reference/block-kit/block-elements/workflow-mention-element.md
 1160a22a0405baba7737a3e49c760d90974cbf29336fefa4209a1c178a21690e  ./reference/block-kit/blocks/actions-block.md
-e4b71a4acad494477ac2efc64dd45b64b78e53226ad43e53ded6a21eb100fc2b  ./reference/block-kit/blocks/alert-block.md
+f4a79a747c63141f0fb7fa30f855489ef94a6eacc13ef550c28e3a66a69ca602  ./reference/block-kit/blocks/alert-block.md
 2e73f3040eb36fd592a266852a5c9e1b0e9f138736bf803e6b85934174d284c9  ./reference/block-kit/blocks/auth-provider-block.md
 b3705da2b074b5b4b730977187c60fae0f0728bbad8bc59816199d64289fa646  ./reference/block-kit/blocks/card-block.md
 3d6f0d6c40321ded36be3da0c1239bf56895ed068320e674cda139c4bf2a177c  ./reference/block-kit/blocks/carousel-block.md
@@ -1210,7 +1213,8 @@ faf41b72d17304c154a1e45edf38ea54952725106de89ca9c5aafceb55cdceb6  ./reference/ty
 30abb28f22c8ed5cf54ce446fb8d73c71f9d6b818713719cc9c9190c272f5cb7  ./reference/views/index.md
 22a44cd89e7b0d66e89e5a2638a6d8079195a09b27c90f875b8ff552a84217fe  ./reference/views/modal-views.md
 fbda53967e23a2b503a21229b5b76970c4683940151e59d7e84e09a0bda4e0c4  ./samples.md
-1ddb830c6fe620d6d026c98d8c44e41ddf53e64e884a98efac9463160ccd0b76  ./slack-marketplace/index.md
+0ba51a3cd9ae51c98b793ef30e44ad8c8df92cfb726f518c0c4d0dd546885bd5  ./slack-marketplace/app-update-notifications.md
+176c32a94a8262013104bfea0b3132db9b303fea6892a6db8514c46187c0f219  ./slack-marketplace/index.md
 4fef103939f03c56610dd8e8ad22de6f59b18f6c5422264f0860d533844f25d8  ./slack-marketplace/marketplace-terms-conditions/index.md
 3487c56da6caa211e5f3a803275df73fd3aa9e76ef5d30a483e1bdc2cbde4bce  ./slack-marketplace/marketplace-terms-conditions/slack-marketplace-agreement.md
 8bcc64074d4b9ec9c77016561602ab4e9537d5df9109c68c0b6e85e3d4b08b2d  ./slack-marketplace/marketplace-terms-conditions/slack-security-review.md
@@ -1326,7 +1330,7 @@ ab993dcee241695af6f4dde7c57a408bfa8e1c8dd7b9ce26ed7035e457e38383  ./tools/bolt-j
 99b9a0246773f68819ae2486584dc3c7f0b31cd2bbbe3491f380e49c3449548c  ./tools/bolt-js/reference/functions/matchmessage.md
 7ea21e42c7da2d0a525d5818a68fba79113eef1b57c1ebe243fb694d0ee27095  ./tools/bolt-js/reference/functions/subtype.md
 dfdf6f9231c76615e036481433f7af56afac7f605a7ee02711570549aeb0a564  ./tools/bolt-js/reference/functions/verifyslackrequest.md
-c4390e69631c60c50b9780853d0adf7298bbccc13ef09756fbacee96379f25e9  ./tools/bolt-js/reference/index.md
+1a3613b1cc59a00749f0af1aa2ff2d46da60c13b62af7cbaa2bf79d28f67f9ad  ./tools/bolt-js/reference/index.md
 05e84605bce29182ec36483fb462e0ed5b0c9fec942e62255822ed1f31addc17  ./tools/bolt-js/reference/interfaces/actionconstraints.md
 8cb06c2b29a55e26fdbd250813af4b7612d9a9d2aa27268c49efe60e17bf040a  ./tools/bolt-js/reference/interfaces/allmiddlewareargs.md
 e01951271948d7c636ed19c8cf7d5c8022500a058b963e7c217c99c0df044c20  ./tools/bolt-js/reference/interfaces/appoptions.md
@@ -1548,7 +1552,7 @@ cc00300bdd4b0127abf395a2450109c188afe0985331a96b4605126d5e234f2a  ./tools/bolt-p
 6f73fdd77968d02ff3f8eff8a1a5c352b7c40d16658ce92afc5e85265f79916e  ./tools/bolt-python/reference/context/set_suggested_prompts.md
 6cbd566a5c6c531c556a629fff6bf316557c6fbd9474415525b48d351ac98787  ./tools/bolt-python/reference/context/set_title.md
 456441265acd6640899ec9b9ab3dc734877ba1bf738ad0f5861ba7d9d8b90803  ./tools/bolt-python/reference/error.md
-7f5f1401adce2f05687ecd16e26455e152c4d499c5a73acccc6b9424d6bcd60c  ./tools/bolt-python/reference/index.md
+37255adc6a7ab7bbd07b7ae1ddb37ed176ac0560eda967c2db984b4a26ddc052  ./tools/bolt-python/reference/index.md
 788267d65e14f0ee842447cea82e2cc713b31be35cca5bd9b93e3b25da6da563  ./tools/bolt-python/reference/kwargs_injection.md
 9ed948eca573861b8603e0738efaed4957ee586417607e153b0749cdb88ef62b  ./tools/bolt-python/reference/lazy_listener.md
 2f2b802f0b93060576142a89dac1b206caa48519f3598ba1e830c8838e84d5b4  ./tools/bolt-python/reference/listener.md
@@ -1822,7 +1826,7 @@ af02ddb29d56bec140255d16bd61662bd551bf234c3fa6eedf47fc54b1d5ff37  ./tools/deno-s
 9edf709b250942c793181571faaf45e6e5c77c8e42d2454d167901a24fdacb38  ./tools/deno-slack-sdk/tutorials/welcome-bot.md
 11c6eeb8423322a235f69b048788cf5cbc24edbef1685c1c50c4bbbf90e4407d  ./tools/deno-slack-sdk/tutorials/workflow-builder-custom-step.md
 ebf8654d3a2be5239b74d670c8f3de96a3847119955f6ce41fda2e1fdd789d30  ./tools/deno-slack-sdk/tutorials/workflows-with-ai-integrations.md
-6adb05c38ef53366146d31a0c92de5d5ef417a7896f6bb42ce6d8dff4419d78e  ./tools/developer-sandboxes.md
+2397fdd3025d71a4e9afbbbd34c8074044dc3c762f6b8f51488841c3ab59f92b  ./tools/developer-sandboxes.md
 19af891095082fed0fabf972607ac7ad2a493ee638a2c719c6c6b6f627fbb665  ./tools/index.md
 e61cfbad372dd431eb8ca5094d2d0c984ff6fb0b317f1546767019b737479a53  ./tools/java-slack-sdk/guides/ai-apps.md
 a587054b5a3e9f84598ebdab558c517387e9c096dacf71f73b66a500a742c193  ./tools/java-slack-sdk/guides/app-distribution.md
@@ -1849,7 +1853,7 @@ cfb794f385ae362f86b3e7cd87b89b7fd8dc450a0d0fb304fab78cc5aa147bb4  ./tools/java-s
 268bec4f019e5d0c19657c44af59da00b8a7914e859762429539bbcff13f283e  ./tools/java-slack-sdk/guides/web-api-client-setup.md
 b85be5cdbc53286aace4249e7b6440d61b4c00605e0553ff930ed880d49f0d59  ./tools/java-slack-sdk/guides/web-api-for-admins.md
 9c349683e71ae036f871fb1daf74e0e76354a1ed1a229cccaa75a88ea4fac2d8  ./tools/java-slack-sdk/index.md
-7e8d36cad7cc79ea2124eb75d48b76f1fdb6aea0ef3a4e94003dc48e3cd039c5  ./tools/java-slack-sdk/reference.md
+5a1c257435dbca79eb16c9f01f474612dfd87b0492348156110791e428d993c2  ./tools/java-slack-sdk/reference.md
 a5379c4a0619e7520857a710608cc422f1dff0e2492e995ec8a226d7a89b367e  ./tools/node-slack-sdk/getting-started.md
 ecd196db97f992c9ae33a03893b2c362b75fe227b797d53e21189dde679bafe3  ./tools/node-slack-sdk/index.md
 a7e52a33f04ce0eee5461fc6e357c07ce5b49de0c2bcf97de97d3dd6790b9e77  ./tools/node-slack-sdk/legacy/events-api.md
@@ -1870,7 +1874,7 @@ b5714703cfb2b376608aebddd82b4c31407d14ccf4ba042f1e93a6d5e22add0c  ./tools/node-s
 25755b11180968520e231de901da7f9de6ec02f639d19c0a29ae8c1476e658a8  ./tools/node-slack-sdk/reference/cli-test/variables/slackcli.md
 e220776735e76587b2ccc753db4a6b9475d768f14ce4532ab064b6c30662d3be  ./tools/node-slack-sdk/reference/cli-test/variables/slackproduct.md
 6b84bf7cdd84d50704b32366ab8e5bb5b3712b60a49277322492a38800a80ca7  ./tools/node-slack-sdk/reference/cli-test/variables/slacktracerid.md
-18b020b33af1fca86f11216dcdd65c067a41ba15abfdaa77d4f8eed0bb56221d  ./tools/node-slack-sdk/reference/index.md
+34d692f5d3392a2d5891008314822d1c7864cda5362fc71b6b9f080e8578ec64  ./tools/node-slack-sdk/reference/index.md
 85ca0b38476b6cd1eefabdec573a5e85afa9e3e4644e232f4749a0da1e51e08a  ./tools/node-slack-sdk/reference/logger/classes/consolelogger.md
 fb497b99679e486e0d3d5fe63b6579548e65b497acbb2f15dabb8f765bc0c348  ./tools/node-slack-sdk/reference/logger/enumerations/loglevel.md
 eb6b10cf37176e2c150f7f45dfcb2e1b3659155cbc9d78a904e8ca84305099d2  ./tools/node-slack-sdk/reference/logger/index.md
@@ -3224,7 +3228,7 @@ fcc44aefcad19bceaecfe99680624188c91390550569b644c045e3e1bfed8258  ./tools/python
 9b34aec2af03d33db1723da0bcec6e043381c7b1cb9b706fd59235b778e339a8  ./tools/python-slack-sdk/reference/audit_logs/v1.md
 9aa64e27fb8226e5943adffdad6d3605ab1a9ef483f7ce037ad4636254214902  ./tools/python-slack-sdk/reference/errors.md
 4c33bf96f866727ceb6e03a2440e34501c92e6da0f654a68cb64797c5b0fe97d  ./tools/python-slack-sdk/reference/http_retry.md
-9f1893f93b03f2f86682310720dd9c6e10d3d7eee84eec362ce90c6644608a0f  ./tools/python-slack-sdk/reference/index.md
+ff34d9657d8dd8d6ffef0f95e5c4a0c40339e7e3bf09c2e396f85786a75ee6dc  ./tools/python-slack-sdk/reference/index.md
 7996f56be471c001d9475c7083201bb2eba3ab0a50516671615d2c142dfd4ca6  ./tools/python-slack-sdk/reference/models/attachments.md
 bcb0e9f5c672c8b009afbc2906d7168be2440d70a84b94dbcdaae4f21fded12c  ./tools/python-slack-sdk/reference/models/blocks.md
 36f106d4f3fb9aaad5f58f92c8d34543bd1610670762e9168c106df0ebccea21  ./tools/python-slack-sdk/reference/models/dialogs.md
