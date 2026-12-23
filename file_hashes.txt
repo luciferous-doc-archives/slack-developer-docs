@@ -346,12 +346,11 @@ dcf64dc88e0cd97cca4c92d3fc2349065c25ab7e4c7ec844af57651d259adc7d  ./changelog/20
 7c642d5b661496fe5d4b201eeabe946642ddfa4a0686dc8e7a1344b188370952  ./changelog/2026/12/16/static-select-search-input.md
 8f6ce19fdea3ad18738877b42a8fb4a8dde9b6b88a73c66efea047bd41562544  ./changelog/2026/12/18/slack-cli.md
 0b12b2f941e734cb816f35c97b128a30e1cfc13e9751077933940aabed3effb2  ./changelog/2026/12/18/slack-skills-plugin.md
-89a462c28b450cc04e27002fa945c633ae2c441c358a3a7ff1ab06f0540f12ba  ./changelog/2026/12/21/block-kit-question-block.md
 f363e17dd48884fb3e2b7d7e5e3ea9d4c31d4b41a0b4b4f12f259645b44c8dac  ./changelog/2026/12/21/semantic-search.md
-1817d5e9565c117b0e47c19f74c841a91fc4f4934321f4fac1f1a054950f04ea  ./changelog/index.md
+5efd349d710d0b9c1e831cc73a05ebcfd02718271d01cf77d1f53ac65a6505fe  ./changelog/index.md
 c6c63495196e5b28ce56bf8779c8bd76770a02bd76df3efe8474d6c9892e08af  ./changelog/tags/announcement.md
 29b29f22ffba3428bd44ae2efe1d33667a8ba1b6806ee5e0e5519926760349e1  ./changelog/tags/beta.md
-5861cd7b85b93d1eacd2ecb91506cfc3b00e9d2a56111eb1526e79be9fc66a03  ./changelog/tags/block-kit.md
+56fff560cdab7a5af2a29333cfbf0693a76c7d9143eb9b45024d3b23e531be79  ./changelog/tags/block-kit.md
 2bf8dd312af7da15acca5d4e024c001a18af0263ceaace3dfc2b2421c3cdf420  ./changelog/tags/bolt-js.md
 e206a4f39f058b81787a4606a707d62db9cf49273b37dbd448d6a85a6abd31cf  ./changelog/tags/breaking-change.md
 51427c47fe2136bc45a5b866e8e6e46276406a4c987848e34f23ed17854d0b40  ./changelog/tags/compilation.md
@@ -360,7 +359,7 @@ e5fffb0766fe38cd26cd726f193fc6266a3a51f25466b4d72069a14a65e3ba3e  ./changelog/ta
 a2b8f733db375d4e9a810c613c93056ce32fe7d469a74c2560080b4a9709861f  ./changelog/tags/deprecation.md
 1c6deba1737d0e1d203488f6cbb78045f4f37323c42b1865065683165d7c33b8  ./changelog/tags/index.md
 89cc9e56f46ad2e253b5fb1733d976b4e8e68debc255f83fc86b7b05e5f4825c  ./changelog/tags/java-slack-sdk.md
-a75dffd5da8efc0f180b89842691c502510e9dd094bd38cf3fcfe95b8a73fb84  ./changelog/tags/new-feature.md
+f13d45207844b1c1ef95d643c7adf2836e5cd4aabab82a1fb8d04e0eaf9f2026  ./changelog/tags/new-feature.md
 a73be48fb6c2db06f2604e0607083177353ed9675760b22858113c3d62f5c823  ./changelog/tags/node-slack-sdk.md
 63d1e72ecee132602b8cf9a7c88465023736b69fde01e337a8792660fea2758f  ./changelog/tags/python-slack-sdk.md
 4311c756f35aa6a3567b5e6eccddea994f74ae81f935ddaee2b6064fe80a8a84  ./changelog/tags/release.md
@@ -501,12 +500,11 @@ f3bc1b813c8eb560255d712f57866a871b23986047c348fb3891d2a8a26ebe23  ./reference/bl
 f5e313ebc27ce17de1060345ef0056f1cd436d6755003ed36497e14e3b6dc28e  ./reference/block-kit/blocks/file-block.md
 d4e71c7c3334146f7a22854d64397c0b95a9b36fc5a8f1f42f069a81d504bac9  ./reference/block-kit/blocks/header-block.md
 03ae0d4fd62bb2a088337d9c9a417c6e361d8ddb8f250299c06ca83c1b212f9b  ./reference/block-kit/blocks/image-block.md
-ea251540838196b9bef6d8d7030d2feaf7dfe424b8f78eeac6b3155e815dfb73  ./reference/block-kit/blocks/index.md
+d9db1001c1515d1c0fc2f7d3e5a31224e9df9fb9f5f0d3c6c0d4dc0903fe1511  ./reference/block-kit/blocks/index.md
 d7ac5ab6f20d127350046b7ce978c522450441c8f853a96701697c36269c0183  ./reference/block-kit/blocks/input-block.md
 e015ca5b2acab9f9956cf6e8140791151a77d2264a66bf07313a5a655e5ba881  ./reference/block-kit/blocks/layout-block.md
 2c429a251db83c02d1dfb5638ba538c8bf3614c0ebcb5d5b83b2131785cba77d  ./reference/block-kit/blocks/markdown-block.md
 9a048d1e24c06460c0f7f338ff05c432f15c6569b0e255649bdb71849899e5ad  ./reference/block-kit/blocks/plan-block.md
-9a066acca5fe8e9c0100f07b62121cebb877ed3045c00b315a0e755a685c4eab  ./reference/block-kit/blocks/question-block.md
 4f469edf3d4a0216a058664a7c4ac37b32772d0c84da16acb59d9936e86ffadc  ./reference/block-kit/blocks/rich-text-block.md
 a3f1c474a729739b8b9faa74104217790611dd6b36a602676f5257c20e9f919e  ./reference/block-kit/blocks/section-block.md
 7a451a9f7b80fd9814722d58fc99cff45c93ad686a6a34b40db75c30b3b21da2  ./reference/block-kit/blocks/table-block.md
@@ -523,7 +521,7 @@ f7cf66556ec764540b40ac5dd2ed49452cec6180aba8cef2641409244ed93815  ./reference/bl
 f3befab1432ac1a1ce633c60d2e902431755c29a65fc0c2034813c4051caa69d  ./reference/block-kit/composition-objects/text-object.md
 8ddc94466e0ab41781c5f6565090825331f6976437ee017f331883b461689a76  ./reference/block-kit/composition-objects/trigger-object.md
 c52ab5b359f9c4c8fa4a7e81b78dafc93643079c594fea636bee4a71468cac5a  ./reference/block-kit/composition-objects/workflow-object.md
-2b2ab7a6f7e8d521bc5e3bb4f6c54aa0bb20e05397acc5785c88cabccac335bc  ./reference/block-kit/index.md
+5b6a718ac9df8ba666c9c58da6d804957afa9e12cdb78e6c596cb5deaab402b7  ./reference/block-kit/index.md
 90e3487dff0098bf2b77b281664ab233711a3928f94f12b466e273e3f1c412be  ./reference/events/accounts_changed.md
 3d0d21a51ef1b658d5e10954a8c8e4f7128c08d0a499440af58851154a391703  ./reference/events/agent_session_stopped.md
 cb30d19665ef8531bb461aed61138cc9aed9fad134b070603d69ecbc46aea050  ./reference/events/agent_session_title_changed.md
@@ -680,7 +678,7 @@ ef2db09df8c05a722325ead43adcf6469daf42660ad6a6ac6928392d9810a4b2  ./reference/ev
 fdb69a23f3a5936954ac69c480d73fbfc4fa33258b5993624425e05603d6dc3c  ./reference/events/user_status_changed.md
 b2e33ebc1ed36e0c110d68a0ad8dbaff9cf292b781ebc42c85205e309182c147  ./reference/events/user_typing.md
 e8e3033f491215f1d430294a10554eea546cd3ba5d91837e2fea3657903fcc14  ./reference/index.md
-2c06499a3b88f1e46169abd7fe29818d2d7dc7be190cc6fafa47e1e96fbf30fd  ./reference/interaction-payloads/block_actions-payload.md
+dc3493fe4fa4e5cf22158e9f007fd5691446aec8eb4b34b1d031455ca4b84392  ./reference/interaction-payloads/block_actions-payload.md
 cd993bc4260f9c49f36af894dae143c6170601c221f055569bdc5bbcbacbde77  ./reference/interaction-payloads/block_suggestion-payload.md
 d5dc88858ad7cb96273a812fcb067068b44af8aad513f94f4316bb63b8637b74  ./reference/interaction-payloads/index.md
 dce469d33b64116f59fa7311a18e1285d7d477315582bd28d96bb6904f8d8833  ./reference/interaction-payloads/shortcuts-interaction-payload.md
@@ -3483,7 +3481,7 @@ e1a5e2962af78147abb87e3385399adc48af2c3eadca0f5cfd454415cb52e11c  ./tools/python
 058a3c45d822d06fda67666fe47667610ce871831eea81b80452bb38afd46c4f  ./tools/python-slack-sdk/tutorial/understanding-oauth-scopes.md
 228ef8a7b97db7b4f845f7582a34e7698757d53e00a3f49e91ba54ace7340945  ./tools/python-slack-sdk/tutorial/uploading-files.md
 fa368d8834d5d3c0d05102d2b329175b37b66101f1e89c315c8969d89d6e066b  ./tools/python-slack-sdk/v3-migration.md
-b03c51f10907981f0d9b6b79433cc38ed33554c4f5f0e39f3117e24a92d82506  ./tools/python-slack-sdk/web.md
+1315a2458e1af2cf5cb9d7e6aebaf51f380f5b8f462400eb71084f9664259237  ./tools/python-slack-sdk/web.md
 22c9a3fdfba17ab0c9a66e0e06a057829e0a7e344904347f228443706164114d  ./tools/python-slack-sdk/webhook.md
 c1151ba0998c38e581241249f6fe33087744522de2233840a02989119b0c9102  ./tools/sandbox-template-demos.md
 fc99a1f14cde8982f3e46d2d6f2314a1a7db7a9870eae900671fce723799c175  ./tools/slack-cli/guides/authorizing-the-slack-cli.md
